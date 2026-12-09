@@ -1,8 +1,8 @@
 {
-  "version": "1.0.2",
-  "bundle": "kod-1.0.2.json",
-  "sha256": "5863f674280fa450844d4e363e6f454bcb9fd1fd582fdc61f3adb873558fc7e3",
+  "version": "1.0.3",
+  "bundle": "kod-1.0.3.json",
+  "sha256": "726754a09c581b24dc913f17e53b4003563044beeb1b2aa1076e0b1e7203f83a",
   "minShell": "1.0.2",
-  "notes": "BizimHesap girişi artık hatırlanıyor.",
-  "date": "2026-12-09T08:56:35.779Z"
+  "notes": "Dolap müşterileri artık BizimHesap'taki adlarla eşleşiyor.",
+  "date": "2026-12-09T10:11:29.155Z"
 }
