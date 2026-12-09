@@ -1,8 +1,8 @@
 {
-  "version": "1.0.14",
-  "bundle": "kod-1.0.14.json",
-  "sha256": "9b81bb59b855dcf13fd03f403383bb435c62e354527f02ef6c049243ad61132e",
+  "version": "1.0.15",
+  "bundle": "kod-1.0.15.json",
+  "sha256": "9b332d62fa60efeea3c6aaa229dcb6b317b326f27e06b7a533fe1b41b9ddf642",
   "minShell": "1.0.2",
-  "notes": "",
-  "date": "2026-12-09T20:47:52.104Z"
+  "notes": "Raporlar: Günlük tahsilat raporu (KK / Nakit / Banka, kişi bazında, PDF)",
+  "date": "2026-12-09T20:58:00.443Z"
 }
