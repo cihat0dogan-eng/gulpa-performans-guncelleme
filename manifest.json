@@ -1,8 +1,8 @@
 {
-  "version": "1.0.12",
-  "bundle": "kod-1.0.12.json",
-  "sha256": "1ca418ba43b87f7fd033eebdaa5d726651de4ffa114acd39543b9eb7b4876a03",
+  "version": "1.0.13",
+  "bundle": "kod-1.0.13.json",
+  "sha256": "9afc631f44e794cce8813df170bf0c0697cd605ff977b93564b6018724102427",
   "minShell": "1.0.2",
-  "notes": "Tedarikçiler müşterilerden ayrıldı.",
-  "date": "2026-12-09T20:38:23.045Z"
+  "notes": "",
+  "date": "2026-12-09T20:47:12.563Z"
 }
