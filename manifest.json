@@ -1,8 +1,8 @@
 {
-  "version": "1.0.9",
-  "bundle": "kod-1.0.9.json",
-  "sha256": "418c6ed6b8073edf3cca9ca0e9f23d65104704c96cf6d1151bb42a2c55404229",
+  "version": "1.0.10",
+  "bundle": "kod-1.0.10.json",
+  "sha256": "8fed946645543074dcd86a8bcaea0460cd7e2703a6a0fae44712e0c2e64b6c92",
   "minShell": "1.0.2",
-  "notes": "Program açılışta tam ekran açılıyor.",
-  "date": "2026-12-09T11:06:09.670Z"
+  "notes": "Başlıkta program sürümü gösteriliyor.",
+  "date": "2026-12-09T11:08:18.798Z"
 }
