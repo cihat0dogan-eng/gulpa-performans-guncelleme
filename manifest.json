@@ -1,8 +1,8 @@
 {
-  "version": "1.0.13",
-  "bundle": "kod-1.0.13.json",
-  "sha256": "9afc631f44e794cce8813df170bf0c0697cd605ff977b93564b6018724102427",
+  "version": "1.0.14",
+  "bundle": "kod-1.0.14.json",
+  "sha256": "9b81bb59b855dcf13fd03f403383bb435c62e354527f02ef6c049243ad61132e",
   "minShell": "1.0.2",
   "notes": "",
-  "date": "2026-12-09T20:47:12.563Z"
+  "date": "2026-12-09T20:47:52.104Z"
 }
