@@ -1,8 +1,8 @@
 {
-  "version": "1.0.5",
-  "bundle": "kod-1.0.5.json",
-  "sha256": "aa1e6efc0d074f7069736d9d28b646798743fb2f2685f5eee3ec0e13ad872121",
+  "version": "1.0.6",
+  "bundle": "kod-1.0.6.json",
+  "sha256": "5e4a229d6c39b7bffa651941da0c1f7a7d36a40db52afec5ee59dffc05f993f3",
   "minShell": "1.0.2",
-  "notes": "Rapor seçimi üste alındı, marka renkleri değiştirilebilir.",
-  "date": "2026-12-09T10:34:14.342Z"
+  "notes": "Badem 0,4 L Premium boyutu düzeltildi.",
+  "date": "2026-12-09T10:37:16.257Z"
 }
