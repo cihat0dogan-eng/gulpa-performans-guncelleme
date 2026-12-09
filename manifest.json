@@ -1,8 +1,8 @@
 {
-  "version": "1.0.4",
-  "bundle": "kod-1.0.4.json",
-  "sha256": "7c2268172d8b2af2e524d9538fb0fe34122766fff97355d8d60e516e6dfe6664",
+  "version": "1.0.5",
+  "bundle": "kod-1.0.5.json",
+  "sha256": "aa1e6efc0d074f7069736d9d28b646798743fb2f2685f5eee3ec0e13ad872121",
   "minShell": "1.0.2",
-  "notes": "Yeni: Raporlar bölümü (su satış raporu, PDF).",
-  "date": "2026-12-09T10:22:15.181Z"
+  "notes": "Rapor seçimi üste alındı, marka renkleri değiştirilebilir.",
+  "date": "2026-12-09T10:34:14.342Z"
 }
