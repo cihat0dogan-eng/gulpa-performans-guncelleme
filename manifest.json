@@ -1,8 +1,8 @@
 {
-  "version": "1.0.10",
-  "bundle": "kod-1.0.10.json",
-  "sha256": "8fed946645543074dcd86a8bcaea0460cd7e2703a6a0fae44712e0c2e64b6c92",
+  "version": "1.0.11",
+  "bundle": "kod-1.0.11.json",
+  "sha256": "ad30f93bf2f9a8865c50c78ef22e576bf4e29c74af7912167e3855d3a9a04553",
   "minShell": "1.0.2",
-  "notes": "Başlıkta program sürümü gösteriliyor.",
-  "date": "2026-12-09T11:08:18.798Z"
+  "notes": "",
+  "date": "2026-12-09T11:10:48.176Z"
 }
