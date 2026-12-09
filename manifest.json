@@ -1,8 +1,8 @@
 {
-  "version": "1.0.6",
-  "bundle": "kod-1.0.6.json",
-  "sha256": "5e4a229d6c39b7bffa651941da0c1f7a7d36a40db52afec5ee59dffc05f993f3",
+  "version": "1.0.7",
+  "bundle": "kod-1.0.7.json",
+  "sha256": "2a96c49a2ca3f4d3100a5d144df2f671a58fabbc3723a1fd7b1f9fccecec6866",
   "minShell": "1.0.2",
-  "notes": "Badem 0,4 L Premium boyutu düzeltildi.",
-  "date": "2026-12-09T10:37:16.257Z"
+  "notes": "PDF tek sayfa A4 yatay; raporu kişi bazında alma.",
+  "date": "2026-12-09T10:48:13.781Z"
 }
