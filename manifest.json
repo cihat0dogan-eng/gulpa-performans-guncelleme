@@ -1,8 +1,8 @@
 {
-  "version": "1.0.16",
-  "bundle": "kod-1.0.16.json",
-  "sha256": "ab8c3badd8c4e074135c6f20c0b72b6bcccd4c792780c5074a2091fd5951f8de",
+  "version": "1.0.17",
+  "bundle": "kod-1.0.17.json",
+  "sha256": "7e99c9270749cc8c83c278f7095bd20f7d6b8a84ff4bf15daea8c0b6af7d9747",
   "minShell": "1.0.2",
-  "notes": "Günlük tahsilat: büyükten küçüğe sıralama, KK/Nakit/Banka renkleri değiştirilebilir, tutarlar çubuklara yakın",
-  "date": "2026-12-09T21:07:26.308Z"
+  "notes": "Günlük tahsilat raporu e-postayla personele gönderilebilir (PDF ekli)",
+  "date": "2026-12-09T21:20:36.748Z"
 }
