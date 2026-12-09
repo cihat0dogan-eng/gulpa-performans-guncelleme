@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "bundle": "kod-1.0.8.json",
-  "sha256": "c5294734a56abc3fb7ac5b9e6bc620b7dc4bf0848742b6da57ebcbbafc9f122c",
+  "version": "1.0.9",
+  "bundle": "kod-1.0.9.json",
+  "sha256": "418c6ed6b8073edf3cca9ca0e9f23d65104704c96cf6d1151bb42a2c55404229",
   "minShell": "1.0.2",
-  "notes": "Yeni rapor: Personel müşteri listesi.",
-  "date": "2026-12-09T11:05:04.127Z"
+  "notes": "Program açılışta tam ekran açılıyor.",
+  "date": "2026-12-09T11:06:09.670Z"
 }
