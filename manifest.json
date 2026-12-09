@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "bundle": "kod-1.0.7.json",
-  "sha256": "2a96c49a2ca3f4d3100a5d144df2f671a58fabbc3723a1fd7b1f9fccecec6866",
+  "version": "1.0.8",
+  "bundle": "kod-1.0.8.json",
+  "sha256": "c5294734a56abc3fb7ac5b9e6bc620b7dc4bf0848742b6da57ebcbbafc9f122c",
   "minShell": "1.0.2",
-  "notes": "PDF tek sayfa A4 yatay; raporu kişi bazında alma.",
-  "date": "2026-12-09T10:48:13.781Z"
+  "notes": "Yeni rapor: Personel müşteri listesi.",
+  "date": "2026-12-09T11:05:04.127Z"
 }
