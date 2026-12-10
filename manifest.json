@@ -1,8 +1,8 @@
 {
-  "version": "1.0.27",
-  "bundle": "kod-1.0.27.json",
-  "sha256": "89155c5ec399bd69f431b75993de0e1ac77df3ab8a0b9bd5c85213d78b9ef2b6",
+  "version": "1.0.28",
+  "bundle": "kod-1.0.28.json",
+  "sha256": "2b6bf58807f9e3e74f8a2b6de3c7f0cf005290cd883ef5f0760812cae4f8424a",
   "minShell": "1.0.2",
-  "notes": "Vadesi geçenler: en çok gecikenden en aza sıralı, ters çevrilebilir",
-  "date": "2026-12-10T20:41:21.617Z"
+  "notes": "Vadesi geçenler: gecikme dağılımı pasta grafiği",
+  "date": "2026-12-10T20:54:13.539Z"
 }
