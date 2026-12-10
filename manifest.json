@@ -1,8 +1,8 @@
 {
-  "version": "1.0.25",
-  "bundle": "kod-1.0.25.json",
-  "sha256": "f3be9230c30b1d696c7f5f0ee4419c2692d2f491ce170dbeee5031011b4c2a9c",
+  "version": "1.0.26",
+  "bundle": "kod-1.0.26.json",
+  "sha256": "875947bfe970c978f8a72826eff27c1abb37c6bf6447f094940b5583bebb561a",
   "minShell": "1.0.2",
-  "notes": "Günlük tahsilat: Banka sütunu kaldırıldı (banka hesabına gelenler Nakit'te)",
-  "date": "2026-12-10T20:32:29.262Z"
+  "notes": "Raporlar: Vadesi geçenler. BizimHesap robot kontrolünde bilgiler dolu gelir",
+  "date": "2026-12-10T20:38:36.161Z"
 }
