@@ -1,8 +1,8 @@
 {
-  "version": "1.0.23",
-  "bundle": "kod-1.0.23.json",
-  "sha256": "5de4c9b741980a911b090582860e65c3a2968ef124790addfbd61390fd51f9e3",
+  "version": "1.0.24",
+  "bundle": "kod-1.0.24.json",
+  "sha256": "0aa7b96d3ea03999b19b099c771ffac4543bba4f290052bb874b90d381042b42",
   "minShell": "1.0.2",
-  "notes": "Pano: Ne alıyor kartında ürün arama",
-  "date": "2026-12-10T20:24:37.474Z"
+  "notes": "Pano: Aylık ciro grafiği tam ekran",
+  "date": "2026-12-10T20:28:28.604Z"
 }
