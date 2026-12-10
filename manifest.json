@@ -1,8 +1,8 @@
 {
-  "version": "1.0.18",
-  "bundle": "kod-1.0.18.json",
-  "sha256": "0511a09281b0b1034adc3806f959744730bf0fe9eeabec073a5c37314fa0167e",
+  "version": "1.0.19",
+  "bundle": "kod-1.0.19.json",
+  "sha256": "a94afefb50ac6a45c0a99d6f768f975b457e649384e68fdc0707be1e7c88e041",
   "minShell": "1.0.2",
-  "notes": "BizimHesap girişi: şifre daha sağlam kaydediliyor, Beni hatırla işaretleniyor, giriş kaydı tutuluyor",
-  "date": "2026-12-10T19:54:59.109Z"
+  "notes": "Pano: Aylık ciro grafiğinde Kategorilere göre görünüm",
+  "date": "2026-12-10T20:10:35.151Z"
 }
