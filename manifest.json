@@ -1,8 +1,8 @@
 {
-  "version": "1.0.17",
-  "bundle": "kod-1.0.17.json",
-  "sha256": "7e99c9270749cc8c83c278f7095bd20f7d6b8a84ff4bf15daea8c0b6af7d9747",
+  "version": "1.0.18",
+  "bundle": "kod-1.0.18.json",
+  "sha256": "0511a09281b0b1034adc3806f959744730bf0fe9eeabec073a5c37314fa0167e",
   "minShell": "1.0.2",
-  "notes": "Günlük tahsilat raporu e-postayla personele gönderilebilir (PDF ekli)",
-  "date": "2026-12-09T21:20:36.748Z"
+  "notes": "BizimHesap girişi: şifre daha sağlam kaydediliyor, Beni hatırla işaretleniyor, giriş kaydı tutuluyor",
+  "date": "2026-12-10T19:54:59.109Z"
 }
