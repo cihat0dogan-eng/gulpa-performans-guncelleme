@@ -1,8 +1,8 @@
 {
-  "version": "1.0.30",
-  "bundle": "kod-1.0.30.json",
-  "sha256": "80e65ebdde1ccd155009eb6ea935abbe95ac5f3f3d7bba657e6d684397c5bf15",
+  "version": "1.0.31",
+  "bundle": "kod-1.0.31.json",
+  "sha256": "7b5a83ebf9a5e487dda4ae98d661a07fd803d87b654ca390610818c8bcc3e90b",
   "minShell": "1.0.2",
-  "notes": "Vadesi geçenler: pastada yüzdeler, ince çubuklar kaldırıldı",
-  "date": "2026-12-10T21:00:17.089Z"
+  "notes": "Vadesi geçenler: kişi çubukları yalnız Tüm personelde",
+  "date": "2026-12-10T21:03:26.745Z"
 }
