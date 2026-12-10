@@ -1,8 +1,8 @@
 {
-  "version": "1.0.22",
-  "bundle": "kod-1.0.22.json",
-  "sha256": "369576cae3e54940e5c18cba9fd456a8ba6b104d779e501d14cce3a6309daa1b",
+  "version": "1.0.23",
+  "bundle": "kod-1.0.23.json",
+  "sha256": "5de4c9b741980a911b090582860e65c3a2968ef124790addfbd61390fd51f9e3",
   "minShell": "1.0.2",
-  "notes": "Güncellemeler artık beklemeden gelir",
-  "date": "2026-12-10T20:22:15.492Z"
+  "notes": "Pano: Ne alıyor kartında ürün arama",
+  "date": "2026-12-10T20:24:37.474Z"
 }
