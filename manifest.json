@@ -1,8 +1,8 @@
 {
-  "version": "1.0.24",
-  "bundle": "kod-1.0.24.json",
-  "sha256": "0aa7b96d3ea03999b19b099c771ffac4543bba4f290052bb874b90d381042b42",
+  "version": "1.0.25",
+  "bundle": "kod-1.0.25.json",
+  "sha256": "f3be9230c30b1d696c7f5f0ee4419c2692d2f491ce170dbeee5031011b4c2a9c",
   "minShell": "1.0.2",
-  "notes": "Pano: Aylık ciro grafiği tam ekran",
-  "date": "2026-12-10T20:28:28.604Z"
+  "notes": "Günlük tahsilat: Banka sütunu kaldırıldı (banka hesabına gelenler Nakit'te)",
+  "date": "2026-12-10T20:32:29.262Z"
 }
