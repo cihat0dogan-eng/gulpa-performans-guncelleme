@@ -1,8 +1,8 @@
 {
-  "version": "1.0.26",
-  "bundle": "kod-1.0.26.json",
-  "sha256": "875947bfe970c978f8a72826eff27c1abb37c6bf6447f094940b5583bebb561a",
+  "version": "1.0.27",
+  "bundle": "kod-1.0.27.json",
+  "sha256": "89155c5ec399bd69f431b75993de0e1ac77df3ab8a0b9bd5c85213d78b9ef2b6",
   "minShell": "1.0.2",
-  "notes": "Raporlar: Vadesi geçenler. BizimHesap robot kontrolünde bilgiler dolu gelir",
-  "date": "2026-12-10T20:38:36.161Z"
+  "notes": "Vadesi geçenler: en çok gecikenden en aza sıralı, ters çevrilebilir",
+  "date": "2026-12-10T20:41:21.617Z"
 }
