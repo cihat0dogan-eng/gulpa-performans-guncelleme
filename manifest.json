@@ -1,8 +1,8 @@
 {
-  "version": "1.0.20",
-  "bundle": "kod-1.0.20.json",
-  "sha256": "bd07031a1131b7fd2520585fed27b7b3af84c6f5fe4608f14bd137dc6814e27a",
+  "version": "1.0.21",
+  "bundle": "kod-1.0.21.json",
+  "sha256": "cc2a5f2fe710fa2e46d9eeed26e5595c80e1b26a5c62081bcd6a98751fa596dc",
   "minShell": "1.0.2",
-  "notes": "Pano: Ne alıyor listesinde ürüne tıklayınca aylık adetleri grafikte",
-  "date": "2026-12-10T20:15:37.651Z"
+  "notes": "Ürün grafiği çizgi grafik, her noktada adet yazıyor",
+  "date": "2026-12-10T20:18:32.518Z"
 }
