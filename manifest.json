@@ -1,8 +1,8 @@
 {
-  "version": "1.0.21",
-  "bundle": "kod-1.0.21.json",
-  "sha256": "cc2a5f2fe710fa2e46d9eeed26e5595c80e1b26a5c62081bcd6a98751fa596dc",
+  "version": "1.0.22",
+  "bundle": "kod-1.0.22.json",
+  "sha256": "369576cae3e54940e5c18cba9fd456a8ba6b104d779e501d14cce3a6309daa1b",
   "minShell": "1.0.2",
-  "notes": "Ürün grafiği çizgi grafik, her noktada adet yazıyor",
-  "date": "2026-12-10T20:18:32.518Z"
+  "notes": "Güncellemeler artık beklemeden gelir",
+  "date": "2026-12-10T20:22:15.492Z"
 }
