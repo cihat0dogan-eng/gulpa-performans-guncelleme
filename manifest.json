@@ -1,8 +1,8 @@
 {
-  "version": "1.0.19",
-  "bundle": "kod-1.0.19.json",
-  "sha256": "a94afefb50ac6a45c0a99d6f768f975b457e649384e68fdc0707be1e7c88e041",
+  "version": "1.0.20",
+  "bundle": "kod-1.0.20.json",
+  "sha256": "bd07031a1131b7fd2520585fed27b7b3af84c6f5fe4608f14bd137dc6814e27a",
   "minShell": "1.0.2",
-  "notes": "Pano: Aylık ciro grafiğinde Kategorilere göre görünüm",
-  "date": "2026-12-10T20:10:35.151Z"
+  "notes": "Pano: Ne alıyor listesinde ürüne tıklayınca aylık adetleri grafikte",
+  "date": "2026-12-10T20:15:37.651Z"
 }
