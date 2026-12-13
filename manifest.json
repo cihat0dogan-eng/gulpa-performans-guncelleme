@@ -1,8 +1,8 @@
 {
-  "version": "1.0.44",
-  "bundle": "kod-1.0.44.json",
-  "sha256": "540698a4b25393db89620538dd7698794c756835114205f0db46f35d24923ba6",
+  "version": "1.0.45",
+  "bundle": "kod-1.0.45.json",
+  "sha256": "d5bb420bd0eba78cf610ccc344c56f3d43e928cc8581762c50835561084e41a5",
   "minShell": "1.0.2",
-  "notes": "Giderler: girilen tutarlar toplanıp kaydediliyor (100.000 ya da 100000); bu ay için ciro ay sonuna oranlanıyor",
-  "date": "2026-12-13T22:17:54.496Z"
+  "notes": "En düşük satış fiyatı son 3 ayın ortalama gider oranıyla",
+  "date": "2026-12-13T22:22:35.282Z"
 }
