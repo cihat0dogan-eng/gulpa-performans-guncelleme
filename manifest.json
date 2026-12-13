@@ -1,8 +1,8 @@
 {
-  "version": "1.0.42",
-  "bundle": "kod-1.0.42.json",
-  "sha256": "5145bce7b2504ada1fdfec9e3f88f1f3cf3ebb1807e3f2b4903098d89ebaf42d",
+  "version": "1.0.43",
+  "bundle": "kod-1.0.43.json",
+  "sha256": "699930420ec546a2a9e1e17b6227f4ccc1e01ee680ecc27377114ee7e8dbe376",
   "minShell": "1.0.2",
-  "notes": "Maliyet grafiğinde satış fiyatı noktalarının rakamları",
-  "date": "2026-12-13T20:55:49.671Z"
+  "notes": "Yeni Giderler sekmesi: aylık giderler ve fire; net kâr, en düşük satış fiyatı ve başa baş altı satışlar",
+  "date": "2026-12-13T22:13:04.151Z"
 }
