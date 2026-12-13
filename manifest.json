@@ -1,8 +1,8 @@
 {
-  "version": "1.0.40",
-  "bundle": "kod-1.0.40.json",
-  "sha256": "bb75d4c6202ce7ab75e2b24aaaa4e9921b0e650976095c14735f90e11697cc12",
+  "version": "1.0.41",
+  "bundle": "kod-1.0.41.json",
+  "sha256": "bd2651ced71dbb93438b903a4d005043db72e3a11c26e60330aa85b4d5469ab8",
   "minShell": "1.0.2",
-  "notes": "Ürün maliyetleri: iki sekme (maliyetler / maliyetin altında satışlar); tarihler eksikse maliyetler kendiliğinden yeniden okunur",
-  "date": "2026-12-13T20:39:27.979Z"
+  "notes": "Ürün maliyetleri: ürüne tıklayınca maliyet değişim grafiği",
+  "date": "2026-12-13T20:52:31.912Z"
 }
