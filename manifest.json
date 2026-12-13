@@ -1,8 +1,8 @@
 {
-  "version": "1.0.33",
-  "bundle": "kod-1.0.33.json",
-  "sha256": "fd087b83ab12119f2f03b3ee4834674cc6976e78db2389c6464abb3889de7004",
+  "version": "1.0.34",
+  "bundle": "kod-1.0.34.json",
+  "sha256": "8ebebe9d92290fb0fba1f8e69aa819eb0320e037e54c91a1a78fc963e9d8d9c3",
   "minShell": "1.0.2",
-  "notes": "Kârlılık: maliyet okumadaki 500 hatası düzeltildi",
-  "date": "2026-12-13T19:50:46.281Z"
+  "notes": "Kârlılık: maliyet okuma için tanı bilgisi",
+  "date": "2026-12-13T19:56:00.778Z"
 }
