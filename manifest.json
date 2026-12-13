@@ -1,8 +1,8 @@
 {
-  "version": "1.0.31",
-  "bundle": "kod-1.0.31.json",
-  "sha256": "7b5a83ebf9a5e487dda4ae98d661a07fd803d87b654ca390610818c8bcc3e90b",
+  "version": "1.0.32",
+  "bundle": "kod-1.0.32.json",
+  "sha256": "b34ece42f0397e784df465b9e47cf722eb34a2b41d6485f007de006112bc865d",
   "minShell": "1.0.2",
-  "notes": "Vadesi geçenler: kişi çubukları yalnız Tüm personelde",
-  "date": "2026-12-10T21:03:26.745Z"
+  "notes": "Raporlar: Kişi bazlı kârlılık; Pano'da kâr oranı",
+  "date": "2026-12-13T19:45:34.256Z"
 }
