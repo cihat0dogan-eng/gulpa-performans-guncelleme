@@ -1,8 +1,8 @@
 {
-  "version": "1.0.41",
-  "bundle": "kod-1.0.41.json",
-  "sha256": "bd2651ced71dbb93438b903a4d005043db72e3a11c26e60330aa85b4d5469ab8",
+  "version": "1.0.42",
+  "bundle": "kod-1.0.42.json",
+  "sha256": "5145bce7b2504ada1fdfec9e3f88f1f3cf3ebb1807e3f2b4903098d89ebaf42d",
   "minShell": "1.0.2",
-  "notes": "Ürün maliyetleri: ürüne tıklayınca maliyet değişim grafiği",
-  "date": "2026-12-13T20:52:31.912Z"
+  "notes": "Maliyet grafiğinde satış fiyatı noktalarının rakamları",
+  "date": "2026-12-13T20:55:49.671Z"
 }
