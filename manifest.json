@@ -1,8 +1,8 @@
 {
-  "version": "1.0.35",
-  "bundle": "kod-1.0.35.json",
-  "sha256": "057f75562ffcc43a64150ae0a2d8b1c85d3aba25c39d8985c1486c30b3810e32",
+  "version": "1.0.36",
+  "bundle": "kod-1.0.36.json",
+  "sha256": "18ab02ff3f4e5f236d2e608b2b893019b187fcb298bb00f90501ca0ae1bdbc40",
   "minShell": "1.0.2",
-  "notes": "Kârlılık ve satış verisi: BizimHesap isteği düzeltildi (ürün kimlikleri ve maliyetler artık okunuyor)",
-  "date": "2026-12-13T20:00:19.698Z"
+  "notes": "Kârlılık: maliyet okuma betiğindeki hata düzeltildi; hatalar artık açıkça yazılıyor",
+  "date": "2026-12-13T20:05:14.608Z"
 }
