@@ -1,8 +1,8 @@
 {
-  "version": "1.0.37",
-  "bundle": "kod-1.0.37.json",
-  "sha256": "bd1d562637e0c68879d6df104c7d6846a87ce5c7cd760ceb17bbfd078c9e471f",
+  "version": "1.0.38",
+  "bundle": "kod-1.0.38.json",
+  "sha256": "02bc53ff70f1f396309f908dd3c7578e65e3d11458f2593abdd05fd540fda2ac",
   "minShell": "1.0.2",
-  "notes": "Kârlılıkta ürün bazında ortalama satış fiyatı; yeni Ürün maliyetleri raporu",
-  "date": "2026-12-13T20:15:59.151Z"
+  "notes": "Yeni rapor: Maliyetin altında satışlar (müşteri, satış elemanı, zarar). Ürün maliyetlerinde maliyet tarihleri",
+  "date": "2026-12-13T20:23:22.551Z"
 }
