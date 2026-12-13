@@ -1,8 +1,8 @@
 {
-  "version": "1.0.32",
-  "bundle": "kod-1.0.32.json",
-  "sha256": "b34ece42f0397e784df465b9e47cf722eb34a2b41d6485f007de006112bc865d",
+  "version": "1.0.33",
+  "bundle": "kod-1.0.33.json",
+  "sha256": "fd087b83ab12119f2f03b3ee4834674cc6976e78db2389c6464abb3889de7004",
   "minShell": "1.0.2",
-  "notes": "Raporlar: Kişi bazlı kârlılık; Pano'da kâr oranı",
-  "date": "2026-12-13T19:45:34.256Z"
+  "notes": "Kârlılık: maliyet okumadaki 500 hatası düzeltildi",
+  "date": "2026-12-13T19:50:46.281Z"
 }
