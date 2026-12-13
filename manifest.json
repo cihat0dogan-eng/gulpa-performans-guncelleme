@@ -1,8 +1,8 @@
 {
-  "version": "1.0.43",
-  "bundle": "kod-1.0.43.json",
-  "sha256": "699930420ec546a2a9e1e17b6227f4ccc1e01ee680ecc27377114ee7e8dbe376",
+  "version": "1.0.44",
+  "bundle": "kod-1.0.44.json",
+  "sha256": "540698a4b25393db89620538dd7698794c756835114205f0db46f35d24923ba6",
   "minShell": "1.0.2",
-  "notes": "Yeni Giderler sekmesi: aylık giderler ve fire; net kâr, en düşük satış fiyatı ve başa baş altı satışlar",
-  "date": "2026-12-13T22:13:04.151Z"
+  "notes": "Giderler: girilen tutarlar toplanıp kaydediliyor (100.000 ya da 100000); bu ay için ciro ay sonuna oranlanıyor",
+  "date": "2026-12-13T22:17:54.496Z"
 }
