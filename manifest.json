@@ -1,8 +1,8 @@
 {
-  "version": "1.0.45",
-  "bundle": "kod-1.0.45.json",
-  "sha256": "d5bb420bd0eba78cf610ccc344c56f3d43e928cc8581762c50835561084e41a5",
+  "version": "1.0.46",
+  "bundle": "kod-1.0.46.json",
+  "sha256": "5a4de2aad06f824f504003740505cca52c28b4be499a35d88ef11a999f4dc0bc",
   "minShell": "1.0.2",
-  "notes": "En düşük satış fiyatı son 3 ayın ortalama gider oranıyla",
-  "date": "2026-12-13T22:22:35.282Z"
+  "notes": "Vadesi geçenler: müşteri arama, İlk 10 / İlk 20 (en büyük borç)",
+  "date": "2026-12-14T21:06:53.529Z"
 }
