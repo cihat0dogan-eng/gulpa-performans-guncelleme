@@ -1,8 +1,8 @@
 {
-  "version": "1.0.48",
-  "bundle": "kod-1.0.48.json",
-  "sha256": "416830a27dcfbf5aa7289c5f59bd985188cb1db50494ab2d8b272dff9e8c0edf",
+  "version": "1.0.49",
+  "bundle": "kod-1.0.49.json",
+  "sha256": "b17ac96d078c73f087f3688472f2d3ed71e3ef83b71c5b19c1afd1cdb43f02c4",
   "minShell": "1.0.2",
-  "notes": "BizimHesap giriş penceresi açılışta beklemeden geliyor",
-  "date": "2026-12-18T14:05:51.895Z"
+  "notes": "Günlük tahsilat: kişi seçimi, günlük/aylık grafik, KK/Nakit pasta grafiği",
+  "date": "2026-12-18T14:09:31.568Z"
 }
