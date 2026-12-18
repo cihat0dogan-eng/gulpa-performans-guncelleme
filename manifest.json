@@ -1,8 +1,8 @@
 {
-  "version": "1.0.47",
-  "bundle": "kod-1.0.47.json",
-  "sha256": "c0152a34e00734e35eccd7e8f01e5dcfc1f52651b03c096691836d8272c96e47",
+  "version": "1.0.48",
+  "bundle": "kod-1.0.48.json",
+  "sha256": "416830a27dcfbf5aa7289c5f59bd985188cb1db50494ab2d8b272dff9e8c0edf",
   "minShell": "1.0.2",
-  "notes": "Vadesi geçenler: sütun başlığına tıklayarak borç, açık bakiye, vade ve gecikmeye göre sıralama",
-  "date": "2026-12-17T20:24:39.946Z"
+  "notes": "BizimHesap giriş penceresi açılışta beklemeden geliyor",
+  "date": "2026-12-18T14:05:51.895Z"
 }
