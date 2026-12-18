@@ -1,8 +1,8 @@
 {
-  "version": "1.0.49",
-  "bundle": "kod-1.0.49.json",
-  "sha256": "b17ac96d078c73f087f3688472f2d3ed71e3ef83b71c5b19c1afd1cdb43f02c4",
+  "version": "1.0.50",
+  "bundle": "kod-1.0.50.json",
+  "sha256": "deecb2b2c4de8dd7ce998c869cfc38356e9ceebee6f02dd3433fd9bd95d58b1a",
   "minShell": "1.0.2",
-  "notes": "Günlük tahsilat: kişi seçimi, günlük/aylık grafik, KK/Nakit pasta grafiği",
-  "date": "2026-12-18T14:09:31.568Z"
+  "notes": "Tahsilat grafiği: ince çubuklar ve çizgi grafik seçeneği",
+  "date": "2026-12-18T14:27:00.154Z"
 }
