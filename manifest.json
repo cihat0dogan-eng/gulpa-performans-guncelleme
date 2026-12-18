@@ -1,8 +1,8 @@
 {
-  "version": "1.0.50",
-  "bundle": "kod-1.0.50.json",
-  "sha256": "deecb2b2c4de8dd7ce998c869cfc38356e9ceebee6f02dd3433fd9bd95d58b1a",
+  "version": "1.0.51",
+  "bundle": "kod-1.0.51.json",
+  "sha256": "627055f4bd4684b942b1360dd626bc27e378a4d143a8c5a7d3d43992bdd46bb4",
   "minShell": "1.0.2",
-  "notes": "Tahsilat grafiği: ince çubuklar ve çizgi grafik seçeneği",
-  "date": "2026-12-18T14:27:00.154Z"
+  "notes": "Tahsilat çizgi grafiği tek çizgi (toplam)",
+  "date": "2026-12-18T14:29:27.857Z"
 }
