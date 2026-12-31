@@ -1,8 +1,8 @@
 {
-  "version": "1.0.53",
-  "bundle": "kod-1.0.53.json",
-  "sha256": "b417d360c9f30c09a7c76647729f75854ae0de56401d78ed8604f93136952a5e",
+  "version": "1.0.54",
+  "bundle": "kod-1.0.54.json",
+  "sha256": "6e2abb38eb5ab0ec2fdcf6b6323e7ba9399fae3c3967b72ac8f108b7c9c519d0",
   "minShell": "1.0.2",
-  "notes": "BizimHesap girişi: telefon doğrulama adımında program bekliyor, sayfaya dokunmuyor (önceden giriş sayfasına geri atıyordu). Giriş penceresi normal Chrome gibi tanıtılıyor, oturum program açıkken canlı tutuluyor.",
-  "date": "2026-12-31T20:57:05.420Z"
+  "notes": "BizimHesap girişi: telefon doğrulama adımında program bekliyor; oturum program açıkken canlı tutuluyor.",
+  "date": "2026-12-31T20:57:44.484Z"
 }
