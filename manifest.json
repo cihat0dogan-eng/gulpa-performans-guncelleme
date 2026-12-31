@@ -1,8 +1,8 @@
 {
-  "version": "1.0.51",
-  "bundle": "kod-1.0.51.json",
-  "sha256": "627055f4bd4684b942b1360dd626bc27e378a4d143a8c5a7d3d43992bdd46bb4",
+  "version": "1.0.52",
+  "bundle": "kod-1.0.52.json",
+  "sha256": "042f72b6c58028c9ba333a03f85ed5112d2f128033e3767740c368ba7b54cb56",
   "minShell": "1.0.2",
-  "notes": "Tahsilat çizgi grafiği tek çizgi (toplam)",
-  "date": "2026-12-18T14:29:27.857Z"
+  "notes": "BizimHesap robot onayı: giriş penceresi kendini normal Chrome olarak tanıtıyor; program açıkken oturum 10 dakikada bir canlı tutuluyor.",
+  "date": "2026-12-31T20:55:49.414Z"
 }
