@@ -1,8 +1,8 @@
 {
-  "version": "1.0.52",
-  "bundle": "kod-1.0.52.json",
-  "sha256": "042f72b6c58028c9ba333a03f85ed5112d2f128033e3767740c368ba7b54cb56",
+  "version": "1.0.53",
+  "bundle": "kod-1.0.53.json",
+  "sha256": "b417d360c9f30c09a7c76647729f75854ae0de56401d78ed8604f93136952a5e",
   "minShell": "1.0.2",
-  "notes": "BizimHesap robot onayı: giriş penceresi kendini normal Chrome olarak tanıtıyor; program açıkken oturum 10 dakikada bir canlı tutuluyor.",
-  "date": "2026-12-31T20:55:49.414Z"
+  "notes": "BizimHesap girişi: telefon doğrulama adımında program bekliyor, sayfaya dokunmuyor (önceden giriş sayfasına geri atıyordu). Giriş penceresi normal Chrome gibi tanıtılıyor, oturum program açıkken canlı tutuluyor.",
+  "date": "2026-12-31T20:57:05.420Z"
 }
