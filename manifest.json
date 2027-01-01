@@ -1,8 +1,8 @@
 {
-  "version": "1.0.55",
-  "bundle": "kod-1.0.55.json",
-  "sha256": "cc5e5d26dc7bb3f6a63542e68df5521add39e19cfaa12dae0dbbc2f8428f470c",
+  "version": "1.0.56",
+  "bundle": "kod-1.0.56.json",
+  "sha256": "cadf90331e54240e7f97ccda5ff909d431a6b13f221a450a9a3f0ac28c348697",
   "minShell": "1.0.2",
-  "notes": "Yeni Dolaplar sekmesi: dolap verilen işletmelerin cirosu, aylık grafik, her dolap için kart (öncesi/sonrası değişim).",
-  "date": "2027-01-01T11:59:34.225Z"
+  "notes": "Dolaplar artık BizimHesap cari kartındaki Not alanından kendiliğinden okunuyor (seri no, adet, marka, alt satırdaki tarih).",
+  "date": "2027-01-01T12:10:18.525Z"
 }
