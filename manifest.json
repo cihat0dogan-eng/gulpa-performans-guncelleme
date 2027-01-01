@@ -1,8 +1,8 @@
 {
-  "version": "1.0.64",
-  "bundle": "kod-1.0.64.json",
-  "sha256": "1a31bba97e36747ee40874c4752b8d34f8130a4285ddaa37728cda8e2b20bdb1",
+  "version": "1.0.65",
+  "bundle": "kod-1.0.65.json",
+  "sha256": "c08ee6d8019e80fe23e42c32c8a0363c5e3579f848ab2062eb53d7c8436a75f1",
   "minShell": "1.0.2",
-  "notes": "Ürün bazlı kişi performansı: Sarıyer, Avşar, Abant gibi marka grupları hızlı seçimde ve arama listesinin başında.",
-  "date": "2027-01-01T16:59:40.000Z"
+  "notes": "Günlük tahsilat: KK ve Nakit yanına Banka (havale/EFT) sütunu eklendi.",
+  "date": "2027-01-01T18:03:08.000Z"
 }
