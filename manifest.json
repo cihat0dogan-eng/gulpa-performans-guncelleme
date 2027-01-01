@@ -1,8 +1,8 @@
 {
-  "version": "1.0.60",
-  "bundle": "kod-1.0.60.json",
-  "sha256": "5b6b3fa3d409a758e0f6cfe4ad672ae0421d030e59f502cbc672fff76ca5b8f7",
+  "version": "1.0.61",
+  "bundle": "kod-1.0.61.json",
+  "sha256": "2747088311db18411524fa68533635e8d2c1f8231ae3a70c800fa649896eaa13",
   "minShell": "1.0.2",
-  "notes": "Dolaplar: dolaplı–dolapsız karşılaştırma (adet/ciro, su markası, dönem), zayıf dolaplar ve dolap verilebilecek ilk 25 işletme. Dolap sonrası değişim artık yalnız tamamlanmış aylarla.",
-  "date": "2027-01-01T12:48:14.433Z"
+  "notes": "Abant ürünleri güncel isimde birleştirildi; aynı ürün artık tek satırda görünüyor.",
+  "date": "2027-01-01T16:05:23.000Z"
 }
