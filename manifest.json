@@ -1,8 +1,8 @@
 {
-  "version": "1.0.65",
-  "bundle": "kod-1.0.65.json",
-  "sha256": "c08ee6d8019e80fe23e42c32c8a0363c5e3579f848ab2062eb53d7c8436a75f1",
+  "version": "1.0.66",
+  "bundle": "kod-1.0.66.json",
+  "sha256": "f23eb00fa0f0f6bf35e32a662bdf836d0db510b3e6bf8efe1012a8d922c88a0c",
   "minShell": "1.0.2",
-  "notes": "Günlük tahsilat: KK ve Nakit yanına Banka (havale/EFT) sütunu eklendi.",
-  "date": "2027-01-01T18:03:08.000Z"
+  "notes": "Günlük tahsilat: KK, Nakit, Banka ve Servis Elemanları ayrı sütunlarda.",
+  "date": "2027-01-01T18:13:07.000Z"
 }
