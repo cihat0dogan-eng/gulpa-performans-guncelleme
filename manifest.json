@@ -1,8 +1,8 @@
 {
-  "version": "1.0.62",
-  "bundle": "kod-1.0.62.json",
-  "sha256": "015108a3fae820a0fc77529ec66b53c4e197da5f4e299ce8ff7993e78928bb99",
+  "version": "1.0.63",
+  "bundle": "kod-1.0.63.json",
+  "sha256": "55bc0a1154cccba26891ab0ae6733610ac087bde7f92e8c5def2a16b174aa0a5",
   "minShell": "1.0.2",
-  "notes": "Badem 0,33, Premium 0,4 ve 0,8 litre ürünleri de tek isimde birleştirildi.",
-  "date": "2027-01-01T16:13:14.000Z"
+  "notes": "Yeni rapor: Ürün bazlı kişi performansı. Ürün ya da marka arayıp kimin ne kadar sattığını görün.",
+  "date": "2027-01-01T16:40:28.000Z"
 }
