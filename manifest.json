@@ -1,8 +1,8 @@
 {
-  "version": "1.0.57",
-  "bundle": "kod-1.0.57.json",
-  "sha256": "a51567b2a6e7731cc410d5b534a52c0dafab46a59d66e70d692585e43d8216d2",
+  "version": "1.0.58",
+  "bundle": "kod-1.0.58.json",
+  "sha256": "fc06e721d3e44f7be0c42b0ea7e8bf0507145873a3cb646de985c1c0c5dda7fc",
   "minShell": "1.0.2",
-  "notes": "Satıcı atamaları daha güvenilir okunuyor (yavaş bağlantıda liste karışmıyor, aynı adlı iki kullanıcı birleşiyor).",
-  "date": "2027-01-01T12:27:01.170Z"
+  "notes": "Üst menü (Pano, Raporlar, Dolaplar, Giderler) daha büyük, simgeli ve belirgin.",
+  "date": "2027-01-01T12:30:07.661Z"
 }
