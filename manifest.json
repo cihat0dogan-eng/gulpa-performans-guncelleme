@@ -1,8 +1,8 @@
 {
-  "version": "1.0.58",
-  "bundle": "kod-1.0.58.json",
-  "sha256": "fc06e721d3e44f7be0c42b0ea7e8bf0507145873a3cb646de985c1c0c5dda7fc",
+  "version": "1.0.59",
+  "bundle": "kod-1.0.59.json",
+  "sha256": "0f26ad9289b896e4af56841cb2f811a21d9dd42d3c63a79175e43eff61a8b928",
   "minShell": "1.0.2",
-  "notes": "Üst menü (Pano, Raporlar, Dolaplar, Giderler) daha büyük, simgeli ve belirgin.",
-  "date": "2027-01-01T12:30:07.661Z"
+  "notes": "Adında kesme işareti veya & olan müşteriler (ör. SİBEL'İN ÇAY EVİ) artık satıcısıyla doğru eşleşiyor ve adları düzgün görünüyor.",
+  "date": "2027-01-01T12:41:42.910Z"
 }
