@@ -1,8 +1,8 @@
 {
-  "version": "1.0.56",
-  "bundle": "kod-1.0.56.json",
-  "sha256": "cadf90331e54240e7f97ccda5ff909d431a6b13f221a450a9a3f0ac28c348697",
+  "version": "1.0.57",
+  "bundle": "kod-1.0.57.json",
+  "sha256": "a51567b2a6e7731cc410d5b534a52c0dafab46a59d66e70d692585e43d8216d2",
   "minShell": "1.0.2",
-  "notes": "Dolaplar artık BizimHesap cari kartındaki Not alanından kendiliğinden okunuyor (seri no, adet, marka, alt satırdaki tarih).",
-  "date": "2027-01-01T12:10:18.525Z"
+  "notes": "Satıcı atamaları daha güvenilir okunuyor (yavaş bağlantıda liste karışmıyor, aynı adlı iki kullanıcı birleşiyor).",
+  "date": "2027-01-01T12:27:01.170Z"
 }
