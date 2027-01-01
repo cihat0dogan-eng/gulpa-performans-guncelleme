@@ -1,8 +1,8 @@
 {
-  "version": "1.0.61",
-  "bundle": "kod-1.0.61.json",
-  "sha256": "2747088311db18411524fa68533635e8d2c1f8231ae3a70c800fa649896eaa13",
+  "version": "1.0.62",
+  "bundle": "kod-1.0.62.json",
+  "sha256": "015108a3fae820a0fc77529ec66b53c4e197da5f4e299ce8ff7993e78928bb99",
   "minShell": "1.0.2",
-  "notes": "Abant ürünleri güncel isimde birleştirildi; aynı ürün artık tek satırda görünüyor.",
-  "date": "2027-01-01T16:05:23.000Z"
+  "notes": "Badem 0,33, Premium 0,4 ve 0,8 litre ürünleri de tek isimde birleştirildi.",
+  "date": "2027-01-01T16:13:14.000Z"
 }
