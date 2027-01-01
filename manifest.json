@@ -1,8 +1,8 @@
 {
-  "version": "1.0.54",
-  "bundle": "kod-1.0.54.json",
-  "sha256": "6e2abb38eb5ab0ec2fdcf6b6323e7ba9399fae3c3967b72ac8f108b7c9c519d0",
+  "version": "1.0.55",
+  "bundle": "kod-1.0.55.json",
+  "sha256": "cc5e5d26dc7bb3f6a63542e68df5521add39e19cfaa12dae0dbbc2f8428f470c",
   "minShell": "1.0.2",
-  "notes": "BizimHesap girişi: telefon doğrulama adımında program bekliyor; oturum program açıkken canlı tutuluyor.",
-  "date": "2026-12-31T20:57:44.484Z"
+  "notes": "Yeni Dolaplar sekmesi: dolap verilen işletmelerin cirosu, aylık grafik, her dolap için kart (öncesi/sonrası değişim).",
+  "date": "2027-01-01T11:59:34.225Z"
 }
