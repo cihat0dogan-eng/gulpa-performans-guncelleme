@@ -1,8 +1,8 @@
 {
-  "version": "1.0.67",
-  "bundle": "kod-1.0.67.json",
-  "sha256": "d28f0655515cdf71c04d4e0efe65a598d8fdc6351b68c61fb9dbb0497c564fb3",
+  "version": "1.0.68",
+  "bundle": "kod-1.0.68.json",
+  "sha256": "1d013170aadd5cd0a25bbc466dd8b813c0eacd26bf8d5a0a2081dbbaaeada4fb",
   "minShell": "1.0.2",
-  "notes": "Raporlar: yeni Tüm satış raporu (Su + her marka grubu sekmeli, kişi × ürün; tek grup ya da hepsi PDF).",
-  "date": "2027-01-02T07:37:40.120Z"
+  "notes": "Tüm satış raporu: ürün payı pastası tam görünüyor, yazılar küçüldü.",
+  "date": "2027-01-02T07:42:22.534Z"
 }
