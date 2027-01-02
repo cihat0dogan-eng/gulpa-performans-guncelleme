@@ -1,8 +1,8 @@
 {
-  "version": "1.0.70",
-  "bundle": "kod-1.0.70.json",
-  "sha256": "d175983d579abb538f52aa6556ee146a6fbd4d22138446742198cf7b82b857b8",
+  "version": "1.0.71",
+  "bundle": "kod-1.0.71.json",
+  "sha256": "58dc21f3e0c0996b7071c42d1a1e487a4f9897390565b75ddbf3955d308d4e1c",
   "minShell": "1.0.2",
-  "notes": "Raporlarda pasta dilimine, çubuğa ya da renk kutusuna çift tıklayınca renk değiştirilebiliyor (Tüm satış ve Su raporu).",
-  "date": "2027-01-02T07:50:40.404Z"
+  "notes": "Tüm satış raporunda her ürün ayrı renk ve adıyla gösteriliyor (Diğer ürünler kaldırıldı)",
+  "date": "2027-01-02T07:51:58.074Z"
 }
