@@ -1,8 +1,8 @@
 {
-  "version": "1.0.68",
-  "bundle": "kod-1.0.68.json",
-  "sha256": "1d013170aadd5cd0a25bbc466dd8b813c0eacd26bf8d5a0a2081dbbaaeada4fb",
+  "version": "1.0.69",
+  "bundle": "kod-1.0.69.json",
+  "sha256": "04093b9d3db04a16fa2e683a23ca5782f8c9f6fe594a7ab3dd6eec8ffd3d8956",
   "minShell": "1.0.2",
-  "notes": "Tüm satış raporu: ürün payı pastası tam görünüyor, yazılar küçüldü.",
-  "date": "2027-01-02T07:42:22.534Z"
+  "notes": "Tüm satış raporu: yeni canlı renkler; grup başlık rengi ve ürün renkleri Renkler düğmesinden ayarlanabilir.",
+  "date": "2027-01-02T07:47:44.032Z"
 }
