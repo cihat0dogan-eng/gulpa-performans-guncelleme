@@ -1,8 +1,8 @@
 {
-  "version": "1.0.69",
-  "bundle": "kod-1.0.69.json",
-  "sha256": "04093b9d3db04a16fa2e683a23ca5782f8c9f6fe594a7ab3dd6eec8ffd3d8956",
+  "version": "1.0.70",
+  "bundle": "kod-1.0.70.json",
+  "sha256": "d175983d579abb538f52aa6556ee146a6fbd4d22138446742198cf7b82b857b8",
   "minShell": "1.0.2",
-  "notes": "Tüm satış raporu: yeni canlı renkler; grup başlık rengi ve ürün renkleri Renkler düğmesinden ayarlanabilir.",
-  "date": "2027-01-02T07:47:44.032Z"
+  "notes": "Raporlarda pasta dilimine, çubuğa ya da renk kutusuna çift tıklayınca renk değiştirilebiliyor (Tüm satış ve Su raporu).",
+  "date": "2027-01-02T07:50:40.404Z"
 }
