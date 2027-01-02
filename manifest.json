@@ -1,8 +1,8 @@
 {
-  "version": "1.0.66",
-  "bundle": "kod-1.0.66.json",
-  "sha256": "f23eb00fa0f0f6bf35e32a662bdf836d0db510b3e6bf8efe1012a8d922c88a0c",
+  "version": "1.0.67",
+  "bundle": "kod-1.0.67.json",
+  "sha256": "d28f0655515cdf71c04d4e0efe65a598d8fdc6351b68c61fb9dbb0497c564fb3",
   "minShell": "1.0.2",
-  "notes": "Günlük tahsilat: KK, Nakit, Banka ve Servis Elemanları ayrı sütunlarda.",
-  "date": "2027-01-01T18:13:07.000Z"
+  "notes": "Raporlar: yeni Tüm satış raporu (Su + her marka grubu sekmeli, kişi × ürün; tek grup ya da hepsi PDF).",
+  "date": "2027-01-02T07:37:40.120Z"
 }
